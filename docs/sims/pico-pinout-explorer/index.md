@@ -1,7 +1,7 @@
 ---
 title: Pico Pinout Explorer
 description: Students can identify the function of each pin on the Raspberry Pi Pico by name and number.
-image: /sims/pico-pinout-explorer/pico-pinout-explorer.png
+image: sims/pico-pinout-explorer/pico-pinout-explorer.png
 og:image: /sims/pico-pinout-explorer/pico-pinout-explorer.png
 twitter:image: /sims/pico-pinout-explorer/pico-pinout-explorer.png
 social:

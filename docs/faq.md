@@ -812,7 +812,7 @@ AI assistants like Claude and ChatGPT can help you understand MicroPython concep
 3. **Review before running** — always read AI-generated code before running it. AI can make mistakes, especially with pin numbers.
 4. **Ask follow-up questions** — if the code does not work, describe what happened and ask for help.
 
-See the [Prompts section](prompts/index.md) for example prompts that work well for MicroPython learning.
+See the [Prompts section](teachers-guide/prompts/index.md) for example prompts that work well for MicroPython learning.
 
 ---
 

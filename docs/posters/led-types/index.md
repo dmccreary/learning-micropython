@@ -1,7 +1,7 @@
 ---
 title: LED Types Compared
 description: An interactive comparison of single-color LEDs, RGB LEDs, NeoPixels (WS2812B), and 8×8 LED matrices — pins, control, and cost — with a built-in quiz.
-image: /posters/led-types/led-types-infographic.png
+image: posters/led-types/led-types-infographic.png
 og:image: /posters/led-types/led-types-infographic.png
 twitter:image: /posters/led-types/led-types-infographic.png
 social:

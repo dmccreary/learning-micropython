@@ -1,7 +1,7 @@
 ---
 title: Python Data Type Explorer
 description: Students can classify a given Python value as integer, float, string, or boolean by examining its form.
-image: /sims/python-data-type-explorer/python-data-type-explorer.png
+image: sims/python-data-type-explorer/python-data-type-explorer.png
 og:image: /sims/python-data-type-explorer/python-data-type-explorer.png
 twitter:image: /sims/python-data-type-explorer/python-data-type-explorer.png
 social:

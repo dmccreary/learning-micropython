@@ -1,7 +1,7 @@
 ---
 title: OLED Wiring Configuration
 description: Students can correctly identify which OLED pin connects to which Pico pin for both I2C and SPI configurations.
-image: /sims/oled-wiring-guide/oled-wiring-guide.png
+image: sims/oled-wiring-guide/oled-wiring-guide.png
 og:image: /sims/oled-wiring-guide/oled-wiring-guide.png
 twitter:image: /sims/oled-wiring-guide/oled-wiring-guide.png
 social:

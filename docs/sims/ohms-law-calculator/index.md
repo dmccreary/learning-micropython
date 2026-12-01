@@ -1,7 +1,7 @@
 ---
 title: Ohm's Law Interactive Calculator
 description: Students can apply Ohm's Law to calculate the required current-limiting resistor value for an LED circuit.
-image: /sims/ohms-law-calculator/ohms-law-calculator.png
+image: sims/ohms-law-calculator/ohms-law-calculator.png
 og:image: /sims/ohms-law-calculator/ohms-law-calculator.png
 twitter:image: /sims/ohms-law-calculator/ohms-law-calculator.png
 social:

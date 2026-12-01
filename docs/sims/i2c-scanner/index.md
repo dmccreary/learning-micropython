@@ -1,7 +1,7 @@
 ---
 title: I2C Bus Scanner
 description: Watch the Pico ask every I2C address "is anyone there?" while an MPU-6050 (0x68), an HMC5883L compass (0x1E) and an SSD1306 display (0x3C) answer with an ACK.
-image: /sims/i2c-scanner/i2c-scanner.png
+image: sims/i2c-scanner/i2c-scanner.png
 og:image: /sims/i2c-scanner/i2c-scanner.png
 twitter:image: /sims/i2c-scanner/i2c-scanner.png
 social:

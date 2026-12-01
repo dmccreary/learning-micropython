@@ -1,7 +1,7 @@
 ---
 title: Blocking vs Non-Blocking Timeline
 description: Students can explain why blocking code misses events and predict whether a non-blocking pattern will detect a button press during a timing gap.
-image: /sims/blocking-vs-nonblocking/blocking-vs-nonblocking.png
+image: sims/blocking-vs-nonblocking/blocking-vs-nonblocking.png
 og:image: /sims/blocking-vs-nonblocking/blocking-vs-nonblocking.png
 twitter:image: /sims/blocking-vs-nonblocking/blocking-vs-nonblocking.png
 social:

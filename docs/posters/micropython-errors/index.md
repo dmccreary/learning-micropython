@@ -1,7 +1,7 @@
 ---
 title: Common MicroPython Errors
 description: An interactive reference to eight common MicroPython errors on the Raspberry Pi Pico — what each traceback means and how to fix it — with a built-in quiz.
-image: /posters/micropython-errors/common-micropython-errors.png
+image: posters/micropython-errors/common-micropython-errors.png
 og:image: /posters/micropython-errors/common-micropython-errors.png
 twitter:image: /posters/micropython-errors/common-micropython-errors.png
 social:

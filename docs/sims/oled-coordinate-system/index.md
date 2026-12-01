@@ -1,7 +1,7 @@
 ---
 title: OLED Drawing Coordinate System
 description: Students can identify any (x, y) coordinate on a 128×64 OLED display and predict which pixel will be affected by a drawing command.
-image: /sims/oled-coordinate-system/oled-coordinate-system.png
+image: sims/oled-coordinate-system/oled-coordinate-system.png
 og:image: /sims/oled-coordinate-system/oled-coordinate-system.png
 twitter:image: /sims/oled-coordinate-system/oled-coordinate-system.png
 social:

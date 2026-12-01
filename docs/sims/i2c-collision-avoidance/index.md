@@ -1,7 +1,7 @@
 ---
 title: I2C Collision-Avoidance Robot
 description: A robot drives around a rectangular arena (top view) with one VL53L0X distance sensor on the I2C bus. Within 15 cm it backs up 20 cm, then flips a coin to turn left or right. The I2C bytes and distance values are shown live.
-image: /sims/i2c-collision-avoidance/i2c-collision-avoidance.png
+image: sims/i2c-collision-avoidance/i2c-collision-avoidance.png
 og:image: /sims/i2c-collision-avoidance/i2c-collision-avoidance.png
 twitter:image: /sims/i2c-collision-avoidance/i2c-collision-avoidance.png
 social:

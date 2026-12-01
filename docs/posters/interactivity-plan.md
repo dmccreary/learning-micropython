@@ -127,7 +127,7 @@ overlap them. Only enable it for an image that has no built-in titles.
 ---
 title: Poster Title
 description: One-sentence summary for SEO and social previews (no colons).
-image: /posters/poster-slug/poster-image.png
+image: posters/poster-slug/poster-image.png
 og:image: /posters/poster-slug/poster-image.png
 twitter:image: /posters/poster-slug/poster-image.png
 social:

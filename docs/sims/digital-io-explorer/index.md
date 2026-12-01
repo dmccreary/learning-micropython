@@ -1,7 +1,7 @@
 ---
 title: Digital I/O Explorer
 description: Students can trace the signal path from a button press through debouncing logic to an LED output, and predict the output state from a given input sequence.
-image: /sims/digital-io-explorer/digital-io-explorer.png
+image: sims/digital-io-explorer/digital-io-explorer.png
 og:image: /sims/digital-io-explorer/digital-io-explorer.png
 twitter:image: /sims/digital-io-explorer/digital-io-explorer.png
 social:

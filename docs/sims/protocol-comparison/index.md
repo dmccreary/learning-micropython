@@ -1,7 +1,7 @@
 ---
 title: Protocol Comparison Explorer
 description: Students can select the appropriate protocol (I2C, SPI, UART, 1-Wire) for a given sensor or peripheral based on its wire count, speed, and use case.
-image: /sims/protocol-comparison/protocol-comparison.png
+image: sims/protocol-comparison/protocol-comparison.png
 og:image: /sims/protocol-comparison/protocol-comparison.png
 twitter:image: /sims/protocol-comparison/protocol-comparison.png
 social:

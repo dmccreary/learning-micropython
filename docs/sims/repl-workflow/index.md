@@ -1,7 +1,7 @@
 ---
 title: REPL Workflow Diagram
 description: Students can describe the Read-Evaluate-Print Loop cycle and distinguish interactive mode from script mode.
-image: /sims/repl-workflow/repl-workflow.png
+image: sims/repl-workflow/repl-workflow.png
 og:image: /sims/repl-workflow/repl-workflow.png
 twitter:image: /sims/repl-workflow/repl-workflow.png
 social:

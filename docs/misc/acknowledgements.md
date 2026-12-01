@@ -11,7 +11,7 @@ Teaching students in rural areas that don't have access to high-tech curriculum 
 been a goal of ours.  I wish to thank [Carl Boudreau](https://www.linkedin.com/in/graphy-giraffe/)
 for his excellent work brining MicroPython to these areas and his allowing us to add his [Barnyard RIFD Project](../kits/rfid-rc522/index.md) to this course.
 
-Integrating [generative AI](../prompts/index.md) into this curriculum as our [related projects] was encouraged by my lifelong friend and mentor, [Arun Batchu](https://www.linkedin.com/in/arunbatchu/).  I will be forever in your debt for your continued support.
+Integrating [generative AI](../teachers-guide/prompts/index.md) into this curriculum as our [related projects] was encouraged by my lifelong friend and mentor, [Arun Batchu](https://www.linkedin.com/in/arunbatchu/).  I will be forever in your debt for your continued support.
 
 Lastly, I wish to thank my wife, Ann Kelly and my daughters, Alona and Mary, and the reset of my family for they continued encouragement in helping students from around the world learn computational thinking.
 

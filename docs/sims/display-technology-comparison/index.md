@@ -1,7 +1,7 @@
 ---
 title: E-Paper vs TFT vs OLED Comparison
 description: Students can select the appropriate display technology (OLED, TFT, e-paper) for a given set of project requirements (power, color, refresh rate, readability).
-image: /sims/display-technology-comparison/display-technology-comparison.png
+image: sims/display-technology-comparison/display-technology-comparison.png
 og:image: /sims/display-technology-comparison/display-technology-comparison.png
 twitter:image: /sims/display-technology-comparison/display-technology-comparison.png
 social:

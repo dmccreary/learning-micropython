@@ -1,7 +1,7 @@
 ---
 title: Motor Driver ICs Compared
 description: An interactive comparison of the L293D, DRV8833, and TB6612FNG motor driver chips covering voltage, current, packaging, and cost with a built-in quiz.
-image: /posters/motor-drivers/motor-drivers-infographic.png
+image: posters/motor-drivers/motor-drivers-infographic.png
 og:image: /posters/motor-drivers/motor-drivers-infographic.png
 twitter:image: /posters/motor-drivers/motor-drivers-infographic.png
 social:

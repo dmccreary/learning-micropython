@@ -1,7 +1,7 @@
 ---
 title: IoT Data Flow Explorer
 description: Students can trace the path of an HTTP GET request from the Pico W through the router to an API server and back as JSON.
-image: /sims/iot-data-flow/iot-data-flow.png
+image: sims/iot-data-flow/iot-data-flow.png
 og:image: /sims/iot-data-flow/iot-data-flow.png
 twitter:image: /sims/iot-data-flow/iot-data-flow.png
 social:

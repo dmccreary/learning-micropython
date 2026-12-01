@@ -1,7 +1,7 @@
 ---
 title: Piano Keyboard Tone Generator
 description: Students can play notes on a virtual keyboard and observe the corresponding frequency values used in MicroPython code.
-image: /sims/piano-tone-generator/piano-tone-generator.png
+image: sims/piano-tone-generator/piano-tone-generator.png
 og:image: /sims/piano-tone-generator/piano-tone-generator.png
 twitter:image: /sims/piano-tone-generator/piano-tone-generator.png
 social:

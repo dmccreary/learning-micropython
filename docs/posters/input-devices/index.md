@@ -1,7 +1,7 @@
 ---
 title: Input Device Comparison
 description: An interactive comparison of six ways to accept user input in MicroPython — push button, potentiometer, rotary encoder, capacitive touch, matrix keypad, and joystick — with pins, signal types, and a built-in quiz.
-image: /posters/input-devices/input-devices-infographic.png
+image: posters/input-devices/input-devices-infographic.png
 og:image: /posters/input-devices/input-devices-infographic.png
 twitter:image: /posters/input-devices/input-devices-infographic.png
 social:

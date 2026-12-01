@@ -1,7 +1,7 @@
 ---
 title: Project Design Process Flowchart
 description: Students can apply the seven-step project design process to plan an original capstone project, identifying requirements, components, and code structure before building.
-image: /sims/project-design-process/project-design-process.png
+image: sims/project-design-process/project-design-process.png
 og:image: /sims/project-design-process/project-design-process.png
 twitter:image: /sims/project-design-process/project-design-process.png
 social:

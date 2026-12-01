@@ -1,7 +1,7 @@
 ---
 title: NeoPixel Color Mixer
 description: Students can construct a target NeoPixel color by adjusting R, G, B sliders and predict the resulting code.
-image: /sims/neopixel-color-mixer/neopixel-color-mixer.png
+image: sims/neopixel-color-mixer/neopixel-color-mixer.png
 og:image: /sims/neopixel-color-mixer/neopixel-color-mixer.png
 twitter:image: /sims/neopixel-color-mixer/neopixel-color-mixer.png
 social:

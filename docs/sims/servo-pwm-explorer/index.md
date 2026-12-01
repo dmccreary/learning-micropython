@@ -1,7 +1,7 @@
 ---
 title: Servo PWM Signal Explorer
 description: Students can convert a desired servo angle to the correct PWM duty cycle value for `servo.duty_u16()`.
-image: /sims/servo-pwm-explorer/servo-pwm-explorer.png
+image: sims/servo-pwm-explorer/servo-pwm-explorer.png
 og:image: /sims/servo-pwm-explorer/servo-pwm-explorer.png
 twitter:image: /sims/servo-pwm-explorer/servo-pwm-explorer.png
 social:

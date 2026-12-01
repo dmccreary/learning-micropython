@@ -1,7 +1,7 @@
 ---
 title: Edge AI on Microcontrollers
 description: An interactive comparison of three ways to run machine learning on tiny hardware — MicroPython with ulab, TensorFlow Lite Micro, and Edge Impulse — with a built-in quiz.
-image: /posters/edge-ai/edge-ai-software-stack.png
+image: posters/edge-ai/edge-ai-software-stack.png
 og:image: /posters/edge-ai/edge-ai-software-stack.png
 twitter:image: /posters/edge-ai/edge-ai-software-stack.png
 social:

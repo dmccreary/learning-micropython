@@ -1,7 +1,7 @@
 ---
 title: MicroPython IDEs Compared
 description: An interactive comparison of Thonny, VS Code with MicroPico, Mu Editor, and the Wokwi simulator covering cost, skill level, debugging, and key strengths with a built-in quiz.
-image: /posters/ides/ide-comparison-infographic.png
+image: posters/ides/ide-comparison-infographic.png
 og:image: /posters/ides/ide-comparison-infographic.png
 twitter:image: /posters/ides/ide-comparison-infographic.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: I2C vs SPI Communication Protocols
 description: An interactive side-by-side comparison of the I2C and SPI serial communication protocols covering wires, topology, speed, addressing, and best uses with a built-in quiz.
-image: /posters/communication-protocols/communication-protocols-infographic.png
+image: posters/communication-protocols/communication-protocols-infographic.png
 og:image: /posters/communication-protocols/communication-protocols-infographic.png
 twitter:image: /posters/communication-protocols/communication-protocols-infographic.png
 social:

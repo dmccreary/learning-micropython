@@ -1,7 +1,7 @@
 ---
 title: Wireless Technologies Compared
 description: An interactive comparison of WiFi, Bluetooth BLE, LoRa, and Zigbee for MicroPython IoT — range, speed, power use, and topology — with a built-in quiz.
-image: /posters/wireless-technologies/wireless-types-infographics.png
+image: posters/wireless-technologies/wireless-types-infographics.png
 og:image: /posters/wireless-technologies/wireless-types-infographics.png
 twitter:image: /posters/wireless-technologies/wireless-types-infographics.png
 social:

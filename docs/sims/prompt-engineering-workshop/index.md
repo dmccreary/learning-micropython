@@ -1,7 +1,7 @@
 ---
 title: Prompt Engineering Workshop
 description: Students can evaluate a given AI prompt for MicroPython coding and identify what details are missing to produce accurate, hardware-specific code.
-image: /sims/prompt-engineering-workshop/prompt-engineering-workshop.png
+image: sims/prompt-engineering-workshop/prompt-engineering-workshop.png
 og:image: /sims/prompt-engineering-workshop/prompt-engineering-workshop.png
 twitter:image: /sims/prompt-engineering-workshop/prompt-engineering-workshop.png
 social:

@@ -2,6 +2,8 @@
 title: Learning MicroPython
 description: A hands-on intelligent textbook for learning MicroPython and physical computing with the Raspberry Pi Pico, ESP32, sensors, displays, motors, and robots — written for students aged 10–18 and curious learners of all ages.
 image: img/cover.png
+social:
+  cards: false
 hide:
   - toc
 ---
@@ -16,7 +18,7 @@ hide:
 
 !!! update
     We now have added support for using generative AI to teach MicroPython.
-    See our [Prompts](./prompts/index.md) page for details.
+    See our [Prompts](teachers-guide/prompts/index.md) page for details.
 
 This website and GitHub repository are resources for learning and teaching MicroPython.  Our initial audience was to students in 5th to 12th grades (10-18 years old).  However, we have found that people from around the world of all ages are interested in learning MicroPython.
 
@@ -114,7 +116,7 @@ such as how to use the MicroPython Remote `mpremote` tools to automate the loadi
 
 This section contains detailed steps to use the popular educational kits that are now integrating MicroPython and the RP2040 microcontroller.  There are many kits and these lessons contain full working programs to build complex projects like a collision avoidance robot with OLED displays.
 
-[MicroPython Kits](kits/01-intro.md)
+[MicroPython Kits](kits/index.md)
 
 ## Related and Reference Material
 

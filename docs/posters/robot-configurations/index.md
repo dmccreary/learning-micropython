@@ -1,7 +1,7 @@
 ---
 title: Robot Drive Configurations
 description: An interactive comparison of five ways to build a mobile robot — differential drive, four-wheel drive, tricycle/Ackermann, mecanum, and quadruped — with a built-in quiz.
-image: /posters/robot-configurations/robot-drive-configurations.png
+image: posters/robot-configurations/robot-drive-configurations.png
 og:image: /posters/robot-configurations/robot-drive-configurations.png
 twitter:image: /posters/robot-configurations/robot-drive-configurations.png
 social:

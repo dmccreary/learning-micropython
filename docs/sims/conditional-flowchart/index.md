@@ -1,7 +1,7 @@
 ---
 title: Interactive Conditional Flowchart
 description: Students can trace the execution path of an if-elif-else chain for a given input value.
-image: /sims/conditional-flowchart/conditional-flowchart.png
+image: sims/conditional-flowchart/conditional-flowchart.png
 og:image: /sims/conditional-flowchart/conditional-flowchart.png
 twitter:image: /sims/conditional-flowchart/conditional-flowchart.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Motor Types Compared
 description: An interactive comparison of DC, servo, and stepper motors — control method, position precision, speed, torque, and cost — with a built-in quiz.
-image: /posters/motor-types/motor-comparison-infographic.png
+image: posters/motor-types/motor-comparison-infographic.png
 og:image: /posters/motor-types/motor-comparison-infographic.png
 twitter:image: /posters/motor-types/motor-comparison-infographic.png
 social:

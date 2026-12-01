@@ -1,7 +1,7 @@
 ---
 title: I2C Two Sensors in a Maze
 description: A robot drives a maze while the Pico takes turns reading an accelerometer and a gyroscope (or an HMC5883L compass) over one shared I2C bus.
-image: /sims/i2c-two-sensors-maze/i2c-two-sensors-maze.png
+image: sims/i2c-two-sensors-maze/i2c-two-sensors-maze.png
 og:image: /sims/i2c-two-sensors-maze/i2c-two-sensors-maze.png
 twitter:image: /sims/i2c-two-sensors-maze/i2c-two-sensors-maze.png
 social:

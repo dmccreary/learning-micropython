@@ -1,7 +1,7 @@
 ---
 title: Arithmetic Operator Explorer
 description: Students can apply the six Python arithmetic operators to compute results and predict outputs for given inputs.
-image: /sims/arithmetic-operator-explorer/arithmetic-operator-explorer.png
+image: sims/arithmetic-operator-explorer/arithmetic-operator-explorer.png
 og:image: /sims/arithmetic-operator-explorer/arithmetic-operator-explorer.png
 twitter:image: /sims/arithmetic-operator-explorer/arithmetic-operator-explorer.png
 social:

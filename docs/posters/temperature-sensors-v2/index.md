@@ -1,7 +1,7 @@
 ---
 title: Temperature Sensors v2
 description: An interactive comparison of the DHT11, DHT22, BME280, DS18B20, and SHT40 temperature sensors, with pinouts, accuracy, interfaces, and a built-in quiz.
-image: /posters/temperature-sensors-v2/temperature-sensors-v2-infographic.png
+image: posters/temperature-sensors-v2/temperature-sensors-v2-infographic.png
 og:image: /posters/temperature-sensors-v2/temperature-sensors-v2-infographic.png
 twitter:image: /posters/temperature-sensors-v2/temperature-sensors-v2-infographic.png
 social:

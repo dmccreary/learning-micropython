@@ -1,7 +1,7 @@
 ---
 title: Digital vs. Analog Signals
 description: An interactive comparison of digital and analog signals with PWM and ADC as the bridge between the two worlds on the Raspberry Pi Pico.
-image: /posters/digital-vs-analog/analog-adc-pwm-infographic.png
+image: posters/digital-vs-analog/analog-adc-pwm-infographic.png
 og:image: /posters/digital-vs-analog/analog-adc-pwm-infographic.png
 twitter:image: /posters/digital-vs-analog/analog-adc-pwm-infographic.png
 social:

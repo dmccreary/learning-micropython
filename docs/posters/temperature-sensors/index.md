@@ -1,7 +1,7 @@
 ---
 title: Temperature Sensors
 description: An interactive comparison of the DHT11, DHT22, BME280, and DS18B20 temperature sensors — pinouts, accuracy, and interfaces — with a built-in quiz.
-image: /posters/temperature-sensors/temperature-sensors-infographic.png
+image: posters/temperature-sensors/temperature-sensors-infographic.png
 og:image: /posters/temperature-sensors/temperature-sensors-infographic.png
 twitter:image: /posters/temperature-sensors/temperature-sensors-infographic.png
 social:

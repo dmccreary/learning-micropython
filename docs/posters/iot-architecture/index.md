@@ -1,7 +1,7 @@
 ---
 title: IoT Architecture Layers
 description: An interactive five-layer IoT reference architecture showing how data flows from a sensor on your desk up through the network, edge, and cloud to a dashboard, with a built-in quiz.
-image: /posters/iot-architecture/iot-architecture-infographic.png
+image: posters/iot-architecture/iot-architecture-infographic.png
 og:image: /posters/iot-architecture/iot-architecture-infographic.png
 twitter:image: /posters/iot-architecture/iot-architecture-infographic.png
 social:

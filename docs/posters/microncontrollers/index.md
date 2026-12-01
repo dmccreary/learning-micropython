@@ -1,7 +1,7 @@
 ---
 title: Microcontroller Boards Compared
 description: An interactive comparison of four popular MicroPython boards — the Raspberry Pi Pico, Pico W, Pico 2, and ESP32 — covering price, RAM, clock speed, GPIO pins, and wireless, with a built-in quiz.
-image: /posters/microncontrollers/microcontroller-infographic-v2.png
+image: posters/microncontrollers/microcontroller-infographic-v2.png
 og:image: /posters/microncontrollers/microcontroller-infographic-v2.png
 twitter:image: /posters/microncontrollers/microcontroller-infographic-v2.png
 social:

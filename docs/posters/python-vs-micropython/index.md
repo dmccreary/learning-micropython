@@ -1,7 +1,7 @@
 ---
 title: Python vs. MicroPython
 description: An interactive side-by-side comparison of Python 3 and MicroPython — platform, RAM, libraries, package managers, storage, hardware access, startup time, and uses — with a built-in quiz.
-image: /posters/python-vs-micropython/python-vs-micropython-infographic.png
+image: posters/python-vs-micropython/python-vs-micropython-infographic.png
 og:image: /posters/python-vs-micropython/python-vs-micropython-infographic.png
 twitter:image: /posters/python-vs-micropython/python-vs-micropython-infographic.png
 social:

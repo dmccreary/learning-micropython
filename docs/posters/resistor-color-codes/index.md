@@ -1,7 +1,7 @@
 ---
 title: Resistor Color Code Chart
 description: An interactive guide to reading a 4-band resistor value from its colored bands, with a color lookup table, a worked example, a mnemonic, and a built-in quiz.
-image: /posters/resistor-color-codes/resistor-color-codes-infographic.png
+image: posters/resistor-color-codes/resistor-color-codes-infographic.png
 og:image: /posters/resistor-color-codes/resistor-color-codes-infographic.png
 twitter:image: /posters/resistor-color-codes/resistor-color-codes-infographic.png
 social:

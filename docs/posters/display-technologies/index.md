@@ -1,7 +1,7 @@
 ---
 title: Display Technologies Compared
 description: An interactive comparison of OLED, TFT color LCD, and ePaper displays for MicroPython — resolution, color, power, and refresh speed — with a built-in quiz.
-image: /posters/display-technologies/display-technologies-infographic.png
+image: posters/display-technologies/display-technologies-infographic.png
 og:image: /posters/display-technologies/display-technologies-infographic.png
 twitter:image: /posters/display-technologies/display-technologies-infographic.png
 social:

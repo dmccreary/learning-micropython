@@ -552,7 +552,7 @@ The process of breaking down complex problems into smaller, more manageable part
 
 **Example:** In a MicroPython program, this could involve separating hardware initialization, sensor reading, and display updating into distinct functions or modules.
 
-Decomposition is a fundamental skill for not just programmers, but also for [prompt engineers](../prompts/index.md) using generative AI models.  A good decomposition prompt is "Please break this project down into discrete steps."
+Decomposition is a fundamental skill for not just programmers, but also for [prompt engineers](../teachers-guide/prompts/index.md) using generative AI models.  A good decomposition prompt is "Please break this project down into discrete steps."
 
 #### dht Module in MicroPython
 

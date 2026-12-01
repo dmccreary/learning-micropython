@@ -1,7 +1,7 @@
 ---
 title: Common Electronic Components
 description: An interactive guide to six fundamental electronic components — the resistor, LED, capacitor, push button, transistor, and potentiometer — with a built-in quiz.
-image: /posters/electronic-components/electrical-components-infographic.png
+image: posters/electronic-components/electrical-components-infographic.png
 og:image: /posters/electronic-components/electrical-components-infographic.png
 twitter:image: /posters/electronic-components/electrical-components-infographic.png
 social:

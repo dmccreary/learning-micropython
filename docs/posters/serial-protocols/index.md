@@ -1,7 +1,7 @@
 ---
 title: "Specialized Serial Protocols: UART · 1-Wire · I2S"
 description: An interactive comparison of three specialized serial protocols — UART, 1-Wire, and I2S — covering wiring, key features, and typical devices, with a built-in quiz.
-image: /posters/serial-protocols/specialized-communication-protocols-infographic.png
+image: posters/serial-protocols/specialized-communication-protocols-infographic.png
 og:image: /posters/serial-protocols/specialized-communication-protocols-infographic.png
 twitter:image: /posters/serial-protocols/specialized-communication-protocols-infographic.png
 social:

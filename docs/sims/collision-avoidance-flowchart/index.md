@@ -1,7 +1,7 @@
 ---
 title: Collision Avoidance Logic Flowchart
 description: Students can trace the control flow of a collision avoidance algorithm and predict the robot's behavior given a set of sensor inputs.
-image: /sims/collision-avoidance-flowchart/collision-avoidance-flowchart.png
+image: sims/collision-avoidance-flowchart/collision-avoidance-flowchart.png
 og:image: /sims/collision-avoidance-flowchart/collision-avoidance-flowchart.png
 twitter:image: /sims/collision-avoidance-flowchart/collision-avoidance-flowchart.png
 social:

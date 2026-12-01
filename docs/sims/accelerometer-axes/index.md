@@ -1,7 +1,7 @@
 ---
 title: Accelerometer Axes Explorer
 description: Students can describe how gravity's 1 g vector distributes across X, Y, and Z axes as the board tilts, and use this to infer tilt angle.
-image: /sims/accelerometer-axes/accelerometer-axes.png
+image: sims/accelerometer-axes/accelerometer-axes.png
 og:image: /sims/accelerometer-axes/accelerometer-axes.png
 twitter:image: /sims/accelerometer-axes/accelerometer-axes.png
 social:

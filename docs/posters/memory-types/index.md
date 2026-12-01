@@ -1,7 +1,7 @@
 ---
 title: Memory Types in MicroPython
 description: An interactive comparison of internal flash, SRAM, microSD cards, and I2C EEPROM — capacity, speed, volatility, and cost — with a built-in quiz.
-image: /posters/memory-types/memeory-types-infographic.png
+image: posters/memory-types/memeory-types-infographic.png
 og:image: /posters/memory-types/memeory-types-infographic.png
 twitter:image: /posters/memory-types/memeory-types-infographic.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Ultrasonic Ranging Explorer
 description: Students can calculate the distance to an object from the echo duration using the speed-of-sound formula.
-image: /sims/ultrasonic-ranging/ultrasonic-ranging.png
+image: sims/ultrasonic-ranging/ultrasonic-ranging.png
 og:image: /sims/ultrasonic-ranging/ultrasonic-ranging.png
 twitter:image: /sims/ultrasonic-ranging/ultrasonic-ranging.png
 social:

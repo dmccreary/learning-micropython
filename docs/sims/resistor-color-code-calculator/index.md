@@ -1,7 +1,7 @@
 ---
 title: Resistor Color Code Calculator
 description: Interactive p5.js MicroSim where students pick the color of each of the four bands on a resistor and watch the resistance value update live in ohms, kilo-ohms, and mega-ohms.
-image: /sims/resistor-color-code-calculator/resistor-color-code-calculator.png
+image: sims/resistor-color-code-calculator/resistor-color-code-calculator.png
 og:image: /sims/resistor-color-code-calculator/resistor-color-code-calculator.png
 twitter:image: /sims/resistor-color-code-calculator/resistor-color-code-calculator.png
 social:

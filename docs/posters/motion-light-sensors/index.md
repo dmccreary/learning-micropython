@@ -1,7 +1,7 @@
 ---
 title: Motion & Light Sensors Compared
 description: An interactive comparison of four sensors that let a MicroPython project sense the world around it — PIR motion, MPU-6050 accelerometer and gyroscope, LDR light sensor, and the APDS-9960 color, proximity, and gesture sensor — with a built-in quiz.
-image: /posters/motion-light-sensors/motion-and-light-sensors-infographic.png
+image: posters/motion-light-sensors/motion-and-light-sensors-infographic.png
 og:image: /posters/motion-light-sensors/motion-and-light-sensors-infographic.png
 twitter:image: /posters/motion-light-sensors/motion-and-light-sensors-infographic.png
 social:

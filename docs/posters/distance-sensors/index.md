@@ -1,7 +1,7 @@
 ---
 title: Distance Sensors
 description: An interactive comparison of IR reflective, HC-SR04 ultrasonic, and VL53L0X laser time-of-flight distance sensors — range, accuracy, and interface — with a built-in quiz.
-image: /posters/distance-sensors/distance-sensors-infographic.png
+image: posters/distance-sensors/distance-sensors-infographic.png
 og:image: /posters/distance-sensors/distance-sensors-infographic.png
 twitter:image: /posters/distance-sensors/distance-sensors-infographic.png
 social:

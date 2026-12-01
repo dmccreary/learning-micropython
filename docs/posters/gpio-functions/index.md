@@ -1,7 +1,7 @@
 ---
 title: GPIO Pin Functions on the Raspberry Pi Pico
 description: An interactive reference to the seven GPIO functions on the Raspberry Pi Pico RP2040 — Digital I/O, PWM, ADC, I2C, SPI, and UART — with pins, MicroPython classes, and a quiz.
-image: /posters/gpio-functions/pico-pin-infographic.png
+image: posters/gpio-functions/pico-pin-infographic.png
 og:image: /posters/gpio-functions/pico-pin-infographic.png
 twitter:image: /posters/gpio-functions/pico-pin-infographic.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Spectrum Analyzer Concept
 description: Students can explain how an FFT converts a time-domain audio signal into a frequency-domain spectrum and identify what the bars in a spectrum analyzer represent.
-image: /sims/spectrum-analyzer-concept/spectrum-analyzer-concept.png
+image: sims/spectrum-analyzer-concept/spectrum-analyzer-concept.png
 og:image: /sims/spectrum-analyzer-concept/spectrum-analyzer-concept.png
 twitter:image: /sims/spectrum-analyzer-concept/spectrum-analyzer-concept.png
 social:

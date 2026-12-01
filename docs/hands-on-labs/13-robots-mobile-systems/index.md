@@ -18,7 +18,7 @@ The price of a base robot is about $25 if you order low-cost parts online. Buyin
 
 !!! Note
     This section covers Raspberry Pi Pico robots with external motor drivers. We also have
-    many robot lessons that use the [Cytron Maker Pi RP2040](../kits/maker-pi-rp2040-robot/index.md) board.
+    many robot lessons that use the [Cytron Maker Pi RP2040](../../kits/maker-pi-rp2040-robot/index.md) board.
     Those robots cost about $20 and are easier for younger students because they do not need any breadboards.
 
 The base robot is a collision avoidance robot. A collision avoidance robot drives forward until it gets close to an object. Then it backs up and turns in a new direction. You test the robot inside a "Robot Corral" — a flat area with six-inch-high walls. You can change settings in your code to help the robot navigate without hitting the walls.

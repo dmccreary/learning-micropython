@@ -1,7 +1,7 @@
 ---
 title: ADC and Potentiometer Explorer
 description: Students can read a potentiometer value, interpret the raw ADC reading, and scale it to volts, percent, and a target range.
-image: /sims/adc-potentiometer-explorer/adc-potentiometer-explorer.png
+image: sims/adc-potentiometer-explorer/adc-potentiometer-explorer.png
 og:image: /sims/adc-potentiometer-explorer/adc-potentiometer-explorer.png
 twitter:image: /sims/adc-potentiometer-explorer/adc-potentiometer-explorer.png
 social:

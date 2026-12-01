@@ -6,7 +6,7 @@
     ![Monty waving welcome](../../img/mascot/welcome.png){ class="mascot-admonition-img" }
     In this lab, you will learn about the Raspberry Pi Pico microcontroller. Let's explore the tiny computer that will power all your projects!
 
-The Raspberry Pi RP2040 is a tiny computer chip. It was designed by the [Raspberry Pi Foundation](../misc/glossary.md#raspberry-pi-foundation). The Pico board uses this chip and costs about $4. It has 264KB of memory — about 100 times more than an older Arduino Uno board. That extra memory lets you do things like drawing pictures on a small screen.
+The Raspberry Pi RP2040 is a tiny computer chip. It was designed by the [Raspberry Pi Foundation](../../misc/glossary.md#raspberry-pi-foundation). The Pico board uses this chip and costs about $4. It has 264KB of memory — about 100 times more than an older Arduino Uno board. That extra memory lets you do things like drawing pictures on a small screen.
 
 ![](../../img/pico-h-microcenter.png)
 "H" is with headers.

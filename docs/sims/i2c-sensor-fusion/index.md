@@ -1,7 +1,7 @@
 ---
 title: I2C Five-Device Sensor Fusion
 description: Five I2C devices (accelerometer, gyroscope, VL53L0X distance sensor, INA219 battery monitor and SSD1306 display) share one bus while the Pico schedules them and fuses accelerometer and gyroscope data into one tilt angle.
-image: /sims/i2c-sensor-fusion/i2c-sensor-fusion.png
+image: sims/i2c-sensor-fusion/i2c-sensor-fusion.png
 og:image: /sims/i2c-sensor-fusion/i2c-sensor-fusion.png
 twitter:image: /sims/i2c-sensor-fusion/i2c-sensor-fusion.png
 social:
