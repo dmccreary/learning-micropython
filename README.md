@@ -44,6 +44,7 @@ pip install -r requirements.txt
 
 # Serve documentation locally
 mkdocs serve
+# or: zensical serve
 
 # Deploy hardware examples using rshell
 ./src/unix-scripts/load-libs.sh
@@ -110,17 +111,20 @@ learning-micropython/
 
 ## 🧑‍💻 Development
 
-### Documentation (MkDocs)
+### Documentation (MkDocs, also builds with [Zensical](https://zensical.org))
 ```bash
 # Serve locally for development
 mkdocs serve
+# or: zensical serve
 
 # Build static site
 mkdocs build
-
-# Deploy to GitHub Pages
-mkdocs gh-deploy
+# or: zensical build -s
 ```
+
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ### Hardware Development
 ```bash
@@ -176,6 +180,7 @@ This project builds upon the incredible work of the open source community. We gr
 - **[MicroPython](https://micropython.org/)** - Python for microcontrollers
 - **[MkDocs](https://www.mkdocs.org/)** - Documentation site generator
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Documentation theme
+- **[Zensical](https://zensical.org)** - the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 
 ### 📦 Python Libraries
 - **[rshell](https://github.com/dhylands/rshell)** - MicroPython remote shell
