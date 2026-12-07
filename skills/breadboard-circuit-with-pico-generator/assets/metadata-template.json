@@ -1,0 +1,47 @@
+{
+  "title": "$MICROSIM_TITLE",
+  "description": "$TWO_TO_THREE_SENTENCE_DESCRIPTION",
+  "creator": "Dan McCreary",
+  "date": "$YYYY-MM-DD",
+  "subject": [
+    "MicroPython",
+    "Raspberry Pi Pico",
+    "Breadboard",
+    "Electronics"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "contributor": [
+    "Claude Code"
+  ],
+  "identifier": "https://dmccreary.github.io/learning-micropython/sims/$MICROSIM_NAME/",
+  "publisher": "Dan McCreary",
+  "educationalLevel": "Upper Elementary, Middle School, High School",
+  "learningResourceType": "simulation",
+  "audience": "Students, Educators",
+  "version": "1.0.0",
+  "bloomLevel": [
+    "$BLOOM_LEVEL"
+  ],
+  "concepts": [
+    "$CONCEPT_1",
+    "$CONCEPT_2"
+  ],
+  "prerequisites": [
+    "$PREREQUISITE"
+  ],
+  "library": "p5.js",
+  "canvasHeight": $CANVAS_HEIGHT,
+  "controls": [
+    {"type": "select", "label": "Board", "purpose": "switch between Pico, Pico W, Pico 2, Pico 2 W"}
+  ],
+  "board": {
+    "variant": "$BOARD_VARIANT",
+    "pin1Hole": "$PIN1_HOLE",
+    "wiring": [
+      {"pin": "$PIN_NAME", "hole": "$PIN_HOLE", "connectsTo": "$CONNECTS_TO"}
+    ]
+  }
+}
