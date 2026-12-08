@@ -49,10 +49,11 @@ const PICO_PIN_TABLE = [
 
 const PICO_ROW_A = 'f';   // pins 1-20 (GP0 side) - always the bottom row
 const PICO_ROW_B = 'e';   // pins 21-40 (power side) - always the top row
-const PICO_MARK_ROW_A = 'h';   // GND markers for side A go two rows further out
-const PICO_MARK_ROW_B = 'c';   // GND + power markers for side B go two rows further out
-const PICO_BODY_ROW_A = 'g';   // the board's real width covers this row too (blank - no pin here)
-const PICO_BODY_ROW_B = 'd';   // same on the power side - board covers it, marker row (c) stays free
+const PICO_BODY_EDGE_ROW_A = 'h';   // the drawn body fully covers out to this row (bottom)
+const PICO_BODY_EDGE_ROW_B = 'c';   // ...and out to this row (top) - matches the real board's
+                                     // width in the reference photos, six rows total (c-h)
+const PICO_MARK_ROW_A = 'i';   // GND markers for side A - the first row still free past the body
+const PICO_MARK_ROW_B = 'b';   // GND + power markers for side B - same, first free row past the body
 const PICO_COL0 = 1;           // pin 1 / pin 40 are always at column 1
 
 const PICO_VARIANTS = {
@@ -123,8 +124,12 @@ function drawPicoBoard(part) {
   const leftX = bbColX(PICO_COL0) - p * 1.1;          // board's left edge
   const rightX = bbColX(PICO_COL0 + 19) + p * 1.1;    // board's right edge
   const cy = (bbRowY(PICO_ROW_A) + bbRowY(PICO_ROW_B)) / 2;
-  const topY = bbRowY(PICO_BODY_ROW_B) - p * 0.9;
-  const botY = bbRowY(PICO_BODY_ROW_A) + p * 0.9;
+  // Edges sit exactly halfway between the last row the body covers and the
+  // first free row past it (0.5 pitch unit beyond the edge row's own
+  // center), so the real board's width-to-height ratio shows up as a taller
+  // body, not just a few covered holes - see references/pico-pinout.md.
+  const topY = bbRowY(PICO_BODY_EDGE_ROW_B) - p * 0.5;
+  const botY = bbRowY(PICO_BODY_EDGE_ROW_A) + p * 0.5;
   const wireless = part.info.wireless;
 
   push();
@@ -245,8 +250,8 @@ function raspberryLogo(cx, cy, r) {
 /**
  * The GND (dark grey) and power (red) marker dots, placed in the row just
  * outside the Pico's own body - the real board is physically wider than its
- * two pin rows, so it covers one extra row of holes on each side (see
- * PICO_BODY_ROW_A/B); the marker row is the next one out from there, the
+ * two pin rows, so it covers three extra rows of holes on each side (see
+ * PICO_BODY_EDGE_ROW_A/B); the marker row is the next one out from there, the
  * first free hole a dab of tape or a short jumper could actually reach on a
  * real breadboard. Side A's marker row only ever gets GND dots; side B's
  * marker row - the "top row" - is the only place a red power dot ever

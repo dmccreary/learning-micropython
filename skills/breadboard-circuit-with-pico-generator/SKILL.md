@@ -36,7 +36,7 @@ before - this document only covers what is specific to placing a Pico on one.
    it occupies on the current board - you never hand-count columns.
 4. **GND pins marked dark grey, power pins marked red**, automatically, in the
    breadboard row just outside the Pico's own body (the real board is wider
-   than its two pin rows, so it covers one extra row of holes on each side
+   than its two pin rows, so it covers three extra rows of holes on each side
    before any free hole appears) - see `references/pico-pinout.md` for
    exactly which eight pins and which three, and why those and not others.
 5. **One variant switch** (`pico`, `picow`, `pico2`, `pico2w`) for every sim that
@@ -179,14 +179,15 @@ free columns **outside columns 1-20** - see the button in
 that does **not** straddle the gutter (an LED, a resistor, a single-row part)
 is unaffected by the Pico at all, but two things to mind for columns 1-20:
 
-- **The board physically covers rows `d` and `g`**, not just `e`/`f` - the
-  real Pico is wider than its two pin rows (see `references/pico-pinout.md`),
-  so those holes are blocked and unusable under the whole Pico. Only rows
-  `a`-`c` (top) and `h`-`j` (bottom) are actually free to wire to.
-- **Which net group** a free column belongs to: rows `a`-`c` are the *same
+- **The board physically covers rows `c` through `h`**, not just `e`/`f` -
+  the real Pico is wider than its two pin rows (see
+  `references/pico-pinout.md`), so those holes are blocked and unusable under
+  the whole Pico. Only rows `a`-`b` (top) and `i`-`j` (bottom) are actually
+  free to wire to.
+- **Which net group** a free column belongs to: rows `a`-`b` are the *same
   net* as the Pico's own row `e` at that column (the power side); rows
-  `h`-`j` are the same net as row `f` (the GPIO side). Tapping the wrong
-  group - say, wiring to `c14` meaning to reach GP14 - silently joins your
+  `i`-`j` are the same net as row `f` (the GPIO side). Tapping the wrong
+  group - say, wiring to `b14` meaning to reach GP14 - silently joins your
   part to whatever power/GND net sits at column 14 instead. Reach for
   `pico.pin(name)` rather than a hand-picked row for exactly this reason.
 
@@ -265,7 +266,7 @@ Pico.** A part placed to the Pico's right is not past column 20 - recheck
 where the new part starts. See §3.3.
 
 **A wire meant for GP14 (or any GPIO) also seems to power something, or reads
-the wrong net.** It was wired to a row-`a`-`d` hole at that column, which is
+the wrong net.** It was wired to a row-`a`-`b` hole at that column, which is
 the *power-side* net (same as row `e`), not the GPIO side (row `f`). See §3.3 -
 use `pico.pin(name)` rather than a hand-picked row.
 

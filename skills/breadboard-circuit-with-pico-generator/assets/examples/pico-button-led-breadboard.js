@@ -63,11 +63,14 @@ function buildCircuit() {
   bbWire({a: pico.pin('GND')[0], b: 'B-3'});
   bbBattery({pos: 'T+5', neg: 'B-3', volts: 3.3, label: 'PICO 3V3'});
 
-  // Power-indicator LED, straight off the rail it announces.
-  bbWire({a: 'T+8', b: 'c8'});
-  bbResistor({a: 'c8', b: 'c10', ohms: 1000, label: 'R1'});
-  bbLED({anode: 'c10', cathode: 'c12', color: 'green', label: 'D1'});   // power indicator
-  bbWire({a: 'c12', b: 'B-12'});
+  // Power-indicator LED, straight off the rail it announces. Row `a` sits
+  // above the Pico's own body (which now covers rows c-h - see
+  // references/pico-pinout.md) so the LED and resistor draw on plain board,
+  // not underneath the Pico's green silkscreen.
+  bbWire({a: 'T+8', b: 'a8'});
+  bbResistor({a: 'a8', b: 'a10', ohms: 1000, label: 'R1'});
+  bbLED({anode: 'a10', cathode: 'a12', color: 'green', label: 'D1'});   // power indicator
+  bbWire({a: 'a12', b: 'B-12'});
 
   // Push button from GP14 to GND - the student's MicroPython program reads
   // this pin as an input with a pull-up; nothing here simulates that logic.
@@ -76,17 +79,17 @@ function buildCircuit() {
   // physical pin 19 (not column 14 - the GPIO number and the pin number only
   // match by coincidence for some pins), so the column comes from
   // pico.pin('GP14') rather than being hand-counted. The tap itself is row
-  // `h`, not row `f`: row f is the Pico's own pin row (already occupied, and
-  // now covered further by the board body at row g - see
+  // `i`, not row `f`: row f is the Pico's own pin row (already occupied, and
+  // now covered further by the board body out through row h - see
   // references/pico-pinout.md), and rows f-j at one column are a single net,
-  // so row h - the first free row past the board on that side - reaches the
+  // so row i - the first free row past the board on that side - reaches the
   // same net GP14 sits on. Never wire directly to a button's own leg hole
   // (e22, f24) either - tap one row further out instead (d22, g24), exactly
   // as the netlist pattern in this skill's SKILL.md does (wire to 'd1',
   // continue from 'j3', never 'e1'/'f3').
   bbButton({at: 'e22', label: 'SW1', key: '1'});   // covers columns 22-24; diagonal pair e22<->f24
   const gp14Col = pico.pin('GP14').slice(1);
-  bbWire({a: 'h' + gp14Col, b: 'd22'});
+  bbWire({a: 'i' + gp14Col, b: 'd22'});
   bbWire({a: 'g24', b: pico.pin('GND')[3]});
 
   describe('', LABEL);

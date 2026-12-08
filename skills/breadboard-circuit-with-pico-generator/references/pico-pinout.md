@@ -39,12 +39,13 @@ terms of, precisely because it reads the same way regardless of which
 physical pin number ends up under it.
 
 The real Pico board is physically wider than its two pin rows (`e`/`f`) -
-confirmed against both reference photos, where the green PCB visibly covers a
-full row of holes beyond each pin row before any free hole appears. This
-skill draws that to scale: the body also covers row `d` (next to `e`) and row
-`g` (next to `f`) - plain board, no pins - so it spans **six rows total**,
-`c` through `h`. Rows `c` and `h` are the first free holes outside the body on
-each side, which is where the marker dots in the next section go.
+confirmed against both reference photos, where the green PCB visibly covers
+rows `c` through `h` completely (three rows of plain board - no pins - on
+each side of the two pin rows), leaving only rows `b` and `i` as the first
+free holes. This skill draws the body to the same scale, both in row count
+and in width-to-height ratio: it spans **six rows total**, `c` through `h`.
+Rows `b` and `i` are the first free holes outside the body on each side,
+which is where the marker dots in the next section go.
 
 ## The 40-pin table
 
@@ -78,11 +79,11 @@ for Pico W, and which Pico 2 / Pico 2 W preserve for backward compatibility.
 
 These are the enhancements this skill adds on top of a plain breadboard
 drawing - small colored dots placed in the breadboard row **just outside the
-Pico's own body** (row `c` above, row `h` below - see "Orientation
-convention" above for why it's two rows out, not one), in the same column as
-the pin they flag. That is also how a real lab bench flags these rows - a dab
-of tape or a short jumper in the first free row past the part, at the column
-that matters.
+Pico's own body** (row `b` above, row `i` below - see "Orientation
+convention" above for why it's three rows out from the pin row, not one), in
+the same column as the pin they flag. That is also how a real lab bench
+flags these rows - a dab of tape or a short jumper in the first free row past
+the part, at the column that matters.
 
 1. **GND marker (dark grey), both sides.** Local position **3, 8, 13 or 18**
    - i.e. every 5th position starting at 3 - is always GND, on side A *and*
