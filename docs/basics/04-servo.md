@@ -45,14 +45,14 @@ Servos use a signal called **Pulse-Width Modulation (PWM)**. The Pico sends
 short pulses at 50 times per second (50 Hz). The **length** of each pulse tells
 the servo where to move:
 
-- A pulse of **1 millisecond (ms)** → 0 degrees
+- A pulse of about **0.5 milliseconds (ms)** → 0 degrees
 - A pulse of **1.5 ms** → 90 degrees (center)
-- A pulse of **2 ms** → 180 degrees
+- A pulse of about **2.5 ms** → 180 degrees
 
 !!! mascot-thinking "Key Idea"
     ![Monty thinking](../img/mascot/thinking.png){ class="mascot-admonition-img" }
-    The Pico's `duty_u16()` value ranges from 0 to 65 535. At 50 Hz, a 1 ms pulse
-    equals a duty value of about **1 638**, and a 2 ms pulse equals about **3 276**.
+    The Pico's `duty_u16()` value ranges from 0 to 65 535. At 50 Hz, a 0.5 ms pulse
+    equals a duty value of about **1 638**, and a 2.5 ms pulse equals about **8 192**.
 
 ## Wiring Steps
 
@@ -73,10 +73,10 @@ servo_pin.freq(50)  # servos need a 50 Hz signal
 
 def set_angle(degrees):
     """Move the servo to the given angle (0 to 180 degrees)."""
-    # Convert degrees to a pulse width between 1 ms and 2 ms
+    # Convert degrees to a pulse width between 0.5 ms and 2.5 ms
     # At 50 Hz, one full cycle = 20 ms = 65535 duty units
-    # 1 ms pulse = 65535 / 20 = 3276 units
-    # 2 ms pulse = 65535 / 10 = 6553 units
+    # 0.5 ms pulse = 65535 * 0.5 / 20 = 1638 units
+    # 2.5 ms pulse = 65535 * 2.5 / 20 = 8192 units
     min_duty = 1638   # duty value for 0 degrees  (0.5 ms pulse)
     max_duty = 8192   # duty value for 180 degrees (2.5 ms pulse)
     duty = int(min_duty + (max_duty - min_duty) * degrees / 180)
