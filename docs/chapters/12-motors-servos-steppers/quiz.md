@@ -104,13 +104,13 @@ Test your understanding of DC motors, H-bridges, servo control, and stepper moto
 
 <div class="upper-alpha" markdown>
 1. 90 steps — one step per degree
-2. 512 half-steps — one quarter of 2048
-3. 2048 half-steps — a full revolution
+2. 1024 half-steps — one quarter of 4096
+3. 4096 half-steps — a full revolution
 4. 180 half-steps — one step per 0.5 degrees
 </div>
 
 ??? question "Show Answer"
-    The correct answer is **B**. The 28BYJ-48 stepper motor takes 2048 half-steps for a full 360° rotation. For 90°, you need 2048 × (90/360) = 2048 × 0.25 = 512 half-steps. This precise counting of steps is what makes stepper motors useful for exact positioning in 3D printers and CNC machines.
+    The correct answer is **B**. The 28BYJ-48 stepper motor takes 4096 half-steps (2048 full steps) for a full 360° rotation. For 90°, you need 4096 × (90/360) = 4096 × 0.25 = 1024 half-steps. This precise counting of steps is what makes stepper motors useful for exact positioning in 3D printers and CNC machines.
 
     **Concept Tested:** Stepper Steps Per Revolution / Stepper Motor Phases
 
@@ -142,7 +142,7 @@ Test your understanding of DC motors, H-bridges, servo control, and stepper moto
 </div>
 
 ??? question "Show Answer"
-    The correct answer is **B**. Full-step mode energizes one or two coils at a time, giving maximum torque with the fewest number of step positions. Half-step mode alternates between energizing one and two coils, doubling the number of available positions (smoother motion) at the cost of slightly reduced holding torque. The 28BYJ-48 uses 2,048 half-steps versus 1,024 full-steps per revolution.
+    The correct answer is **B**. Full-step mode energizes one or two coils at a time, giving maximum torque with the fewest number of step positions. Half-step mode alternates between energizing one and two coils, doubling the number of available positions (smoother motion) at the cost of slightly reduced holding torque. The 28BYJ-48 uses 4,096 half-steps versus 2,048 full steps per revolution.
 
     **Concept Tested:** Half-Step vs Full-Step
 

@@ -226,7 +226,7 @@ A stepper motor has multiple electromagnetic coils called **phases**. By energiz
 
 **Half-step mode** alternates between energizing one phase and two phases at once. This doubles the number of positions (halves the step size), giving smoother motion at the cost of slightly lower torque.
 
-A common 28BYJ-48 stepper with a ULN2003 driver board takes 2,048 steps for one full 360° rotation in half-step mode.
+A common 28BYJ-48 stepper with a ULN2003 driver board takes 2,048 full steps for one full 360° rotation. In half-step mode that is 4,096 half-steps.
 
 ### Stepper Driver — ULN2003
 
@@ -258,12 +258,13 @@ def step(sequence, delay_ms=2):
             pin.value(val)
         utime.sleep_ms(delay_ms)
 
-STEPS_PER_REV = 2048   # 28BYJ-48 in half-step mode
+HALF_STEPS_PER_REV = 4096   # 28BYJ-48 in half-step mode
 
 def rotate_degrees(degrees, clockwise=True):
-    steps_needed = int(STEPS_PER_REV * degrees / 360)
+    # step() runs through the whole sequence once, which is 8 half-steps
+    cycles_needed = int(HALF_STEPS_PER_REV * degrees / 360 / len(HALF_STEP))
     seq = HALF_STEP if clockwise else list(reversed(HALF_STEP))
-    for _ in range(steps_needed):
+    for _ in range(cycles_needed):
         step(seq)
 
 rotate_degrees(90)    # turn 90° clockwise
@@ -289,7 +290,7 @@ rotate_degrees(90)    # turn 90° clockwise
 - A **flyback diode** protects the circuit from back-EMF spikes when the motor stops.
 - Servos require **50 Hz PWM** with pulse widths of 1–2 ms for 0°–180° rotation.
 - Use `duty_u16 = pulse_us / 20000 × 65535` to calculate the duty cycle from pulse width in µs.
-- A **stepper motor** moves in exact steps; the 28BYJ-48 + ULN2003 combo needs 2,048 half-steps per revolution.
+- A **stepper motor** moves in exact steps; the 28BYJ-48 + ULN2003 combo needs 4,096 half-steps per revolution.
 
 ??? question "Quick Check: What is the duty_u16 value for a 1.5 ms center servo pulse at 50 Hz? (Click to reveal)"
     **4,915** — `1500 µs / 20000 µs × 65535 ≈ 4915`. This is the center position (90°) for most standard servos.
